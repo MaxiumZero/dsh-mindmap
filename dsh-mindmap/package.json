@@ -1,0 +1,65 @@
+{
+  "name": "dsh-mindmap",
+  "version": "0.1.0",
+  "description": "Editable, persistent mind maps for DeepSeekRuntime (DSH) conversations: mainline snapshots, virtual branches, imported history, materials, in-node ask, and a model-readable map.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "THIRD-PARTY-NOTICES.md"
+  ],
+  "scripts": {
+    "check": "node --check lib/index.js && node --check lib/client.js"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-runtime",
+    "mindmap",
+    "thoughtdag",
+    "canvas",
+    "visualization"
+  ],
+  "author": "dsh-mindmap contributors",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MaxiumZero/dsh-mindmap.git"
+  },
+  "homepage": "https://github.com/MaxiumZero/dsh-mindmap#readme",
+  "bugs": {
+    "url": "https://github.com/MaxiumZero/dsh-mindmap/issues"
+  },
+  "engines": {
+    "node": ">=24.9.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer"
+      ]
+    }
+  }
+}
