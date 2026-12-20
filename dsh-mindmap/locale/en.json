@@ -1,9 +1,0 @@
-{
-  "meta": {
-    "title": "Mind map",
-    "description": "Editable mind maps for conversations: nested map folders, a real mainline session, virtual branches, imported history, per-node token labels and original snapshots, readable by the model.",
-    "detail": "docs/DETAIL.md"
-  },
-  "panel": "Mind map",
-  "tab": "Mind map"
-}

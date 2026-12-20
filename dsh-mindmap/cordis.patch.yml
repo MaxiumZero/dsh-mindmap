@@ -1,8 +1,0 @@
-# dsh-mindmap: an editable mind map for DSH sessions.
-# The plugin is mounted into the web profile; it adds its own panel and a
-# session-scoped right sidebar tab without touching the built-in workspace
-# browser or its session list.
-- insert:
-    - id: mindmap
-      name: dsh-mindmap
-      config: {}
